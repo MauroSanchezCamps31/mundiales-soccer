@@ -1,0 +1,29 @@
+/* src/components/Footer/Footer.css */
+.main-footer {
+  /* Estilo para fijar el footer si la página no es lo suficientemente larga */
+  /* Aunque es mejor usar estilos globales para el layout (ej. flexbox en el body/root) */
+  width: 100%;
+  background-color: #333; /* Un gris oscuro/negro */
+  color: #f1f1f1;
+  padding: 20px 30px;
+  margin-top: 40px; /* Separación visual del contenido principal */
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.main-footer p {
+  margin: 5px 0;
+  font-size: 0.9em;
+}
+
+.footer-autor {
+  color: #008080; /* Usamos el color de acento del header */
+  font-weight: 500;
+}

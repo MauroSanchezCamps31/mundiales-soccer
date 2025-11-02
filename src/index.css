@@ -1,13 +1,59 @@
-body {
+/* src/index.css */
+
+/* 1. Reset Básico */
+* {
+  box-sizing: border-box;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* 2. Estilos del Body y Root */
+:root, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  color: #333; /* Color de texto principal */
+  line-height: 1.6;
+  background-color: #f4f4f4; /* Fondo claro general */
+}
+
+/* 3. Layout de la Aplicación (Flexbox para Sticky Footer) */
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+/* El contenido principal debe ocupar todo el espacio disponible */
+.main-content {
+  flex-grow: 1; /* Ocupa el espacio restante entre header y footer */
+  padding: 20px 0; /* Espacio vertical para el contenido */
+}
+
+/* 4. Estilos de Tipografía y Enlaces */
+h1, h2, h3 {
+  margin-bottom: 0.5em;
+  color: #004d40; /* Color primario para títulos */
+}
+
+/* Estilo general para todos los enlaces (si no tienen un estilo de componente específico) */
+a {
+  color: #008080; /* Color de acento */
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #005c5c;
+}
+
+/* 5. Contenedor Central */
+/* Útil para centrar contenido que no es Header/Footer */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
 }

@@ -1,0 +1,51 @@
+/* src/components/Header/Header.css */
+.main-header {
+  background-color: #004d40; /* Verde oscuro, color primario */
+  color: white;
+  padding: 15px 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between; /* Espacia el logo y la navegación */
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto; /* Centra el contenido en el header */
+}
+
+.header-logo {
+  color: white;
+  text-decoration: none;
+  font-size: 1.8em;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.header-logo:hover {
+  color: #a7ffeb; /* Tono más claro al pasar el ratón */
+}
+
+.header-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+}
+
+.header-nav li {
+  margin-left: 25px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1em;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.nav-link:hover {
+  background-color: #006666; /* Un tono un poco más claro para el hover */
+}
